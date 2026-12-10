@@ -160,7 +160,7 @@ make reproduce                         # 見出し数値の再現照合（quick�
 - `src/validation.py` — 入力検証層（矛盾は診断へ、形式不正は名前付きエラーで拒否）
 - `src/cli.py` — 端末デモ
 - `docs/` — rules.md（法根拠）/ model.md（定式化）/ domain-structure.md（領域構造）
-- `eval/` — ベンチマーク・結果・外部ベンチマーク適配（INRC / MiniZinc）
+- `eval/` — ベンチマーク・結果・外部ベンチマーク用アダプタ（INRC / MiniZinc）
 - `colab/` — 自己完結型 PPO ノートブック
 
 ## データと範囲について
