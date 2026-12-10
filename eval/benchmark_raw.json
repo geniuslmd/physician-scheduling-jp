@@ -1,0 +1,2762 @@
+{
+ "hardware": {
+  "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "cpus": 4
+ },
+ "suite": {
+  "small": {
+   "rows": [
+    {
+     "seed": 0,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 114,
+     "status": "FEASIBLE",
+     "gap": 0.1434,
+     "wall_s": 14.96,
+     "critical_fill": 1.0,
+     "fill_rate": 0.8772,
+     "violations": 0,
+     "within_tier_pay_spread": 175000,
+     "burden_spread": 19.245,
+     "pref_rate": 0.99,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 1,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 104,
+     "status": "FEASIBLE",
+     "gap": 0.7677,
+     "wall_s": 15.04,
+     "critical_fill": 1.0,
+     "fill_rate": 1.0,
+     "violations": 0,
+     "within_tier_pay_spread": 61000,
+     "burden_spread": 12.47,
+     "pref_rate": 0.9904,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 2,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 106,
+     "status": "FEASIBLE",
+     "gap": 0.003,
+     "wall_s": 15.04,
+     "critical_fill": 1.0,
+     "fill_rate": 0.8396,
+     "violations": 0,
+     "within_tier_pay_spread": 150000,
+     "burden_spread": 18.87,
+     "pref_rate": 0.9775,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 3,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 113,
+     "status": "FEASIBLE",
+     "gap": 0.0857,
+     "wall_s": 15.03,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9735,
+     "violations": 0,
+     "within_tier_pay_spread": 150000,
+     "burden_spread": 20.045,
+     "pref_rate": 0.9727,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 4,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 106,
+     "status": "FEASIBLE",
+     "gap": 0.0217,
+     "wall_s": 15.03,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9528,
+     "violations": 0,
+     "within_tier_pay_spread": 175000,
+     "burden_spread": 14.975,
+     "pref_rate": 0.9703,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 5,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 114,
+     "status": "FEASIBLE",
+     "gap": 0.0209,
+     "wall_s": 15.0,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9386,
+     "violations": 0,
+     "within_tier_pay_spread": 338000,
+     "burden_spread": 19.87,
+     "pref_rate": 0.9346,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 6,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 121,
+     "status": "FEASIBLE",
+     "gap": 0.2092,
+     "wall_s": 15.02,
+     "critical_fill": 1.0,
+     "fill_rate": 0.8512,
+     "violations": 0,
+     "within_tier_pay_spread": 136000,
+     "burden_spread": 13.32,
+     "pref_rate": 0.9806,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 7,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 108,
+     "status": "FEASIBLE",
+     "gap": 0.0032,
+     "wall_s": 15.02,
+     "critical_fill": 1.0,
+     "fill_rate": 0.713,
+     "violations": 0,
+     "within_tier_pay_spread": 495000,
+     "burden_spread": 22.325,
+     "pref_rate": 0.9481,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 8,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 99,
+     "status": "FEASIBLE",
+     "gap": 0.6977,
+     "wall_s": 15.04,
+     "critical_fill": 1.0,
+     "fill_rate": 1.0,
+     "violations": 0,
+     "within_tier_pay_spread": 103000,
+     "burden_spread": 17.59,
+     "pref_rate": 0.9899,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 9,
+     "scale": "small",
+     "doctors": 12,
+     "sites": 4,
+     "slots": 108,
+     "status": "FEASIBLE",
+     "gap": 0.1489,
+     "wall_s": 15.04,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9352,
+     "violations": 0,
+     "within_tier_pay_spread": 152000,
+     "burden_spread": 19.5,
+     "pref_rate": 0.9307,
+     "doctrine_ok": true,
+     "curve": null
+    }
+   ],
+   "stats": {
+    "n": 10,
+    "doctrine_share": 1.0,
+    "critical_fill": {
+     "mean": 1.0,
+     "std": 0.0
+    },
+    "gap": {
+     "mean": 0.2101,
+     "std": 0.2701
+    },
+    "wall_s": {
+     "mean": 15.022,
+     "std": 0.024
+    }
+   }
+  },
+  "medium": {
+   "rows": [
+    {
+     "seed": 0,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 185,
+     "status": "FEASIBLE",
+     "gap": 0.1578,
+     "wall_s": 24.99,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9297,
+     "violations": 0,
+     "within_tier_pay_spread": 830000,
+     "burden_spread": 30.695,
+     "pref_rate": 0.9593,
+     "doctrine_ok": true,
+     "curve": [
+      [
+       0.41,
+       618740.0,
+       -5550785.0
+      ],
+      [
+       1.21,
+       608710.0,
+       -18860.0
+      ],
+      [
+       2.11,
+       608680.0,
+       -17845.0
+      ],
+      [
+       3.01,
+       598575.0,
+       -16380.0
+      ],
+      [
+       3.79,
+       528525.0,
+       52980.0
+      ],
+      [
+       4.4,
+       528505.0,
+       52980.0
+      ],
+      [
+       4.5,
+       528495.0,
+       109855.0
+      ],
+      [
+       4.5,
+       518510.0,
+       109855.0
+      ],
+      [
+       5.19,
+       457980.0,
+       112870.0
+      ],
+      [
+       6.51,
+       447845.0,
+       114275.0
+      ],
+      [
+       6.62,
+       437840.0,
+       114275.0
+      ],
+      [
+       6.9,
+       406915.0,
+       114295.0
+      ],
+      [
+       7.1,
+       396910.0,
+       114295.0
+      ],
+      [
+       7.12,
+       396900.0,
+       114295.0
+      ],
+      [
+       7.81,
+       396880.0,
+       114295.0
+      ],
+      [
+       8.0,
+       386875.0,
+       114295.0
+      ],
+      [
+       8.11,
+       376855.0,
+       114295.0
+      ],
+      [
+       8.12,
+       356830.0,
+       114295.0
+      ],
+      [
+       8.5,
+       346960.0,
+       114295.0
+      ],
+      [
+       8.59,
+       346930.0,
+       114295.0
+      ],
+      [
+       8.91,
+       346925.0,
+       114295.0
+      ],
+      [
+       10.1,
+       326840.0,
+       114295.0
+      ],
+      [
+       10.61,
+       316865.0,
+       114295.0
+      ],
+      [
+       10.8,
+       316815.0,
+       114295.0
+      ],
+      [
+       11.59,
+       316805.0,
+       114295.0
+      ],
+      [
+       12.62,
+       306920.0,
+       114295.0
+      ],
+      [
+       16.03,
+       297005.0,
+       114295.0
+      ],
+      [
+       17.49,
+       206950.0,
+       114295.0
+      ],
+      [
+       19.2,
+       206850.0,
+       114295.0
+      ],
+      [
+       19.79,
+       196810.0,
+       114295.0
+      ],
+      [
+       20.31,
+       187390.0,
+       114295.0
+      ],
+      [
+       21.02,
+       187385.0,
+       114295.0
+      ],
+      [
+       23.01,
+       187375.0,
+       114295.0
+      ],
+      [
+       23.5,
+       187355.0,
+       114295.0
+      ],
+      [
+       24.12,
+       135705.0,
+       114295.0
+      ]
+     ]
+    },
+    {
+     "seed": 1,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 180,
+     "status": "FEASIBLE",
+     "gap": 2.0655,
+     "wall_s": 24.98,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9778,
+     "violations": 0,
+     "within_tier_pay_spread": 545000,
+     "burden_spread": 21.37,
+     "pref_rate": 0.9886,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 2,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 186,
+     "status": "FEASIBLE",
+     "gap": 2.0528,
+     "wall_s": 24.98,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9946,
+     "violations": 0,
+     "within_tier_pay_spread": 1148000,
+     "burden_spread": 29.0,
+     "pref_rate": 0.9514,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 3,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 176,
+     "status": "FEASIBLE",
+     "gap": 0.6843,
+     "wall_s": 25.0,
+     "critical_fill": 1.0,
+     "fill_rate": 1.0,
+     "violations": 0,
+     "within_tier_pay_spread": 820000,
+     "burden_spread": 32.27,
+     "pref_rate": 0.9545,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 4,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 191,
+     "status": "FEASIBLE",
+     "gap": 1.8046,
+     "wall_s": 24.99,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9843,
+     "violations": 0,
+     "within_tier_pay_spread": 697000,
+     "burden_spread": 22.275,
+     "pref_rate": 0.9734,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 5,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 188,
+     "status": "FEASIBLE",
+     "gap": 0.8986,
+     "wall_s": 25.01,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9362,
+     "violations": 0,
+     "within_tier_pay_spread": 959000,
+     "burden_spread": 26.05,
+     "pref_rate": 0.9886,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 6,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 184,
+     "status": "FEASIBLE",
+     "gap": 1.2917,
+     "wall_s": 25.01,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9511,
+     "violations": 0,
+     "within_tier_pay_spread": 767000,
+     "burden_spread": 22.695,
+     "pref_rate": 0.9771,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 7,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 187,
+     "status": "FEASIBLE",
+     "gap": 1.9011,
+     "wall_s": 24.97,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9572,
+     "violations": 0,
+     "within_tier_pay_spread": 810000,
+     "burden_spread": 26.1,
+     "pref_rate": 0.9497,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 8,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 193,
+     "status": "FEASIBLE",
+     "gap": 3.4968,
+     "wall_s": 25.0,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9896,
+     "violations": 0,
+     "within_tier_pay_spread": 1008000,
+     "burden_spread": 34.425,
+     "pref_rate": 0.9581,
+     "doctrine_ok": true,
+     "curve": null
+    },
+    {
+     "seed": 9,
+     "scale": "medium",
+     "doctors": 24,
+     "sites": 5,
+     "slots": 186,
+     "status": "FEASIBLE",
+     "gap": 3.2185,
+     "wall_s": 24.98,
+     "critical_fill": 1.0,
+     "fill_rate": 0.9785,
+     "violations": 0,
+     "within_tier_pay_spread": 605000,
+     "burden_spread": 18.945,
+     "pref_rate": 0.9835,
+     "doctrine_ok": true,
+     "curve": null
+    }
+   ],
+   "stats": {
+    "n": 10,
+    "doctrine_share": 1.0,
+    "critical_fill": {
+     "mean": 1.0,
+     "std": 0.0
+    },
+    "gap": {
+     "mean": 1.7572,
+     "std": 1.0015
+    },
+    "wall_s": {
+     "mean": 24.991,
+     "std": 0.013
+    }
+   }
+  },
+  "large": {
+   "rows": [
+    {
+     "seed": 0,
+     "scale": "large",
+     "doctors": 60,
+     "sites": 36,
+     "slots": 847,
+     "status": "FEASIBLE",
+     "gap": 0.9901,
+     "wall_s": 120.11,
+     "critical_fill": 1.0,
+     "fill_rate": 0.4604,
+     "violations": 0,
+     "within_tier_pay_spread": 2375000,
+     "burden_spread": 38.3,
+     "pref_rate": 0.9718,
+     "doctrine_ok": true,
+     "curve": [
+      [
+       15.36,
+       5003980.0,
+       -127952375.0
+      ],
+      [
+       21.07,
+       4983840.0,
+       -127952375.0
+      ],
+      [
+       22.94,
+       4983835.0,
+       -127952375.0
+      ],
+      [
+       24.38,
+       4983815.0,
+       -127952375.0
+      ],
+      [
+       27.96,
+       4973815.0,
+       -12893930.0
+      ],
+      [
+       33.17,
+       4963815.0,
+       -12893930.0
+      ],
+      [
+       33.75,
+       4953815.0,
+       -12893930.0
+      ],
+      [
+       33.97,
+       4943815.0,
+       -12893930.0
+      ],
+      [
+       35.67,
+       4913815.0,
+       -12893930.0
+      ],
+      [
+       38.68,
+       4863810.0,
+       -12893930.0
+      ],
+      [
+       38.96,
+       4853810.0,
+       -12893930.0
+      ],
+      [
+       39.18,
+       4813795.0,
+       -12893930.0
+      ],
+      [
+       41.48,
+       4813705.0,
+       -1671795.0
+      ],
+      [
+       42.06,
+       4813700.0,
+       -1601760.0
+      ],
+      [
+       44.46,
+       4813695.0,
+       -657280.0
+      ],
+      [
+       45.45,
+       4793680.0,
+       -546110.0
+      ],
+      [
+       46.56,
+       4783675.0,
+       -546110.0
+      ],
+      [
+       47.18,
+       4773675.0,
+       -248310.0
+      ],
+      [
+       50.48,
+       4773670.0,
+       -79955.0
+      ],
+      [
+       51.87,
+       4753660.0,
+       -79790.0
+      ],
+      [
+       54.48,
+       4743640.0,
+       -79430.0
+      ],
+      [
+       56.07,
+       4743635.0,
+       -9570.0
+      ],
+      [
+       57.35,
+       4723445.0,
+       -9190.0
+      ],
+      [
+       66.29,
+       4723435.0,
+       -8475.0
+      ],
+      [
+       68.65,
+       4713435.0,
+       -8475.0
+      ],
+      [
+       71.05,
+       4713400.0,
+       -8475.0
+      ],
+      [
+       71.16,
+       4703390.0,
+       -8475.0
+      ],
+      [
+       72.28,
+       4703325.0,
+       -8475.0
+      ],
+      [
+       76.35,
+       4703315.0,
+       -8255.0
+      ],
+      [
+       78.68,
+       4703310.0,
+       -7425.0
+      ],
+      [
+       79.58,
+       4693300.0,
+       -7425.0
+      ],
+      [
+       79.78,
+       4683285.0,
+       -7425.0
+      ],
+      [
+       81.75,
+       4603270.0,
+       -6915.0
+      ],
+      [
+       82.06,
+       4603220.0,
+       43505.0
+      ],
+      [
+       84.18,
+       4603165.0,
+       43520.0
+      ],
+      [
+       85.08,
+       4603155.0,
+       43520.0
+      ],
+      [
+       85.65,
+       4603150.0,
+       43520.0
+      ],
+      [
+       91.36,
+       4603140.0,
+       44640.0
+      ],
+      [
+       92.47,
+       4603110.0,
+       44640.0
+      ],
+      [
+       95.56,
+       4603105.0,
+       44640.0
+      ],
+      [
+       105.76,
+       4603100.0,
+       44640.0
+      ],
+      [
+       109.28,
+       4602830.0,
+       44640.0
+      ],
+      [
+       110.47,
+       4602815.0,
+       45205.0
+      ],
+      [
+       112.37,
+       4592815.0,
+       45205.0
+      ],
+      [
+       114.38,
+       4592810.0,
+       45480.0
+      ],
+      [
+       114.68,
+       4582900.0,
+       45480.0
+      ],
+      [
+       117.36,
+       4582895.0,
+       45480.0
+      ]
+     ]
+    },
+    {
+     "seed": 1,
+     "scale": "large",
+     "doctors": 60,
+     "sites": 36,
+     "slots": 877,
+     "status": "FEASIBLE",
+     "gap": 1.0427,
+     "wall_s": 120.12,
+     "critical_fill": 1.0,
+     "fill_rate": 0.4846,
+     "violations": 0,
+     "within_tier_pay_spread": 2357500,
+     "burden_spread": 34.67,
+     "pref_rate": 0.9694,
+     "doctrine_ok": true,
+     "curve": [
+      [
+       34.79,
+       5198445.0,
+       -17181055.0
+      ],
+      [
+       37.0,
+       5148440.0,
+       -17181055.0
+      ],
+      [
+       41.58,
+       5088165.0,
+       -17181055.0
+      ],
+      [
+       43.58,
+       5078165.0,
+       -7076765.0
+      ],
+      [
+       49.59,
+       5078160.0,
+       -2006705.0
+      ],
+      [
+       50.88,
+       5068160.0,
+       -758495.0
+      ],
+      [
+       53.05,
+       5058140.0,
+       -358445.0
+      ],
+      [
+       53.17,
+       5048150.0,
+       -358445.0
+      ],
+      [
+       53.74,
+       4716140.0,
+       -358445.0
+      ],
+      [
+       57.29,
+       4716135.0,
+       -308465.0
+      ],
+      [
+       57.68,
+       4706135.0,
+       -308465.0
+      ],
+      [
+       60.7,
+       4706130.0,
+       -308465.0
+      ],
+      [
+       64.7,
+       4666055.0,
+       -308465.0
+      ],
+      [
+       64.81,
+       4666050.0,
+       -308465.0
+      ],
+      [
+       68.6,
+       4656020.0,
+       -197800.0
+      ],
+      [
+       70.51,
+       4656000.0,
+       -197800.0
+      ],
+      [
+       72.41,
+       4655995.0,
+       -197470.0
+      ],
+      [
+       75.78,
+       4645995.0,
+       -197470.0
+      ],
+      [
+       81.0,
+       4635995.0,
+       -197470.0
+      ],
+      [
+       82.81,
+       4625955.0,
+       -197470.0
+      ],
+      [
+       84.08,
+       4615945.0,
+       -197470.0
+      ],
+      [
+       87.3,
+       4615875.0,
+       -197210.0
+      ],
+      [
+       90.88,
+       4605865.0,
+       -196880.0
+      ],
+      [
+       92.9,
+       4595865.0,
+       -196755.0
+      ],
+      [
+       93.41,
+       4595825.0,
+       -196755.0
+      ],
+      [
+       97.6,
+       4585815.0,
+       -196185.0
+      ],
+      [
+       99.48,
+       4585810.0,
+       -195200.0
+      ],
+      [
+       102.28,
+       4585805.0,
+       -194560.0
+      ],
+      [
+       103.19,
+       4585795.0,
+       -194560.0
+      ],
+      [
+       106.68,
+       4585785.0,
+       -193880.0
+      ],
+      [
+       108.2,
+       4585745.0,
+       -193880.0
+      ],
+      [
+       109.4,
+       4585740.0,
+       -193880.0
+      ],
+      [
+       109.98,
+       4585735.0,
+       -193880.0
+      ],
+      [
+       112.2,
+       4585725.0,
+       -193880.0
+      ],
+      [
+       112.58,
+       4585720.0,
+       -193880.0
+      ],
+      [
+       115.11,
+       4575705.0,
+       -193880.0
+      ],
+      [
+       117.18,
+       4535610.0,
+       -193880.0
+      ]
+     ]
+    },
+    {
+     "seed": 2,
+     "scale": "large",
+     "doctors": 60,
+     "sites": 36,
+     "slots": 843,
+     "status": "FEASIBLE",
+     "gap": 1.387,
+     "wall_s": 120.09,
+     "critical_fill": 1.0,
+     "fill_rate": 0.5386,
+     "violations": 0,
+     "within_tier_pay_spread": 1987500,
+     "burden_spread": 31.65,
+     "pref_rate": 0.9758,
+     "doctrine_ok": true,
+     "curve": [
+      [
+       15.13,
+       4593980.0,
+       -122947590.0
+      ],
+      [
+       22.33,
+       4573950.0,
+       -122947590.0
+      ],
+      [
+       24.13,
+       4543950.0,
+       -122947590.0
+      ],
+      [
+       25.42,
+       4523860.0,
+       -16412810.0
+      ],
+      [
+       34.04,
+       4523855.0,
+       -15058625.0
+      ],
+      [
+       37.27,
+       4473860.0,
+       -15058625.0
+      ],
+      [
+       38.75,
+       4473790.0,
+       -11721490.0
+      ],
+      [
+       38.83,
+       4463790.0,
+       -3458115.0
+      ],
+      [
+       39.34,
+       4443790.0,
+       -3318985.0
+      ],
+      [
+       41.42,
+       4433780.0,
+       -2604865.0
+      ],
+      [
+       41.44,
+       4423780.0,
+       -2604865.0
+      ],
+      [
+       42.73,
+       4393760.0,
+       -2604865.0
+      ],
+      [
+       42.92,
+       4393755.0,
+       -2604865.0
+      ],
+      [
+       43.42,
+       4383755.0,
+       -2435415.0
+      ],
+      [
+       44.75,
+       4373695.0,
+       -2365205.0
+      ],
+      [
+       45.34,
+       4363695.0,
+       -2365205.0
+      ],
+      [
+       46.44,
+       4343675.0,
+       -2365205.0
+      ],
+      [
+       46.64,
+       4323665.0,
+       -2155150.0
+      ],
+      [
+       48.83,
+       4323660.0,
+       -1975040.0
+      ],
+      [
+       50.52,
+       4323650.0,
+       -1975040.0
+      ],
+      [
+       53.55,
+       4323640.0,
+       -1904520.0
+      ],
+      [
+       53.91,
+       4323625.0,
+       -1904520.0
+      ],
+      [
+       54.82,
+       4052130.0,
+       -1904520.0
+      ],
+      [
+       62.01,
+       4041955.0,
+       -1766065.0
+      ],
+      [
+       62.51,
+       4041945.0,
+       -1766065.0
+      ],
+      [
+       63.62,
+       4041925.0,
+       -1766065.0
+      ],
+      [
+       65.35,
+       4041920.0,
+       -1766065.0
+      ],
+      [
+       67.32,
+       4031915.0,
+       -1766065.0
+      ],
+      [
+       67.94,
+       4021905.0,
+       -1766065.0
+      ],
+      [
+       69.73,
+       4021895.0,
+       -1766065.0
+      ],
+      [
+       70.74,
+       4011795.0,
+       -1766065.0
+      ],
+      [
+       71.23,
+       4011785.0,
+       -1766065.0
+      ],
+      [
+       71.52,
+       4011780.0,
+       -1766065.0
+      ],
+      [
+       71.84,
+       4011775.0,
+       -1750520.0
+      ],
+      [
+       76.93,
+       4011760.0,
+       -1595420.0
+      ],
+      [
+       77.53,
+       3991745.0,
+       -1595420.0
+      ],
+      [
+       79.32,
+       3991740.0,
+       -1595420.0
+      ],
+      [
+       81.15,
+       3991735.0,
+       -1594595.0
+      ],
+      [
+       82.12,
+       3991710.0,
+       -1594595.0
+      ],
+      [
+       84.23,
+       3971725.0,
+       -1594595.0
+      ],
+      [
+       87.33,
+       3971720.0,
+       -1594595.0
+      ],
+      [
+       87.94,
+       3971715.0,
+       -1594595.0
+      ],
+      [
+       91.64,
+       3971710.0,
+       -1594595.0
+      ],
+      [
+       95.73,
+       3971705.0,
+       -1553675.0
+      ],
+      [
+       96.84,
+       3971635.0,
+       -1523255.0
+      ],
+      [
+       96.94,
+       3971630.0,
+       -1523250.0
+      ],
+      [
+       97.12,
+       3961630.0,
+       -1523250.0
+      ],
+      [
+       97.22,
+       3961625.0,
+       -1523250.0
+      ],
+      [
+       98.74,
+       3961620.0,
+       -1523245.0
+      ],
+      [
+       100.12,
+       3951240.0,
+       -1523245.0
+      ],
+      [
+       102.01,
+       3941235.0,
+       -1523245.0
+      ],
+      [
+       103.44,
+       3941230.0,
+       -1523245.0
+      ],
+      [
+       105.14,
+       3941225.0,
+       -1523245.0
+      ],
+      [
+       106.42,
+       3941210.0,
+       -1523245.0
+      ],
+      [
+       108.71,
+       3941190.0,
+       -1523245.0
+      ],
+      [
+       111.25,
+       3941185.0,
+       -1523245.0
+      ],
+      [
+       113.83,
+       3921165.0,
+       -1523245.0
+      ],
+      [
+       118.32,
+       3901140.0,
+       -1523245.0
+      ],
+      [
+       119.23,
+       3901135.0,
+       -1523245.0
+      ]
+     ]
+    }
+   ],
+   "stats": {
+    "n": 3,
+    "doctrine_share": 1.0,
+    "critical_fill": {
+     "mean": 1.0,
+     "std": 0.0
+    },
+    "gap": {
+     "mean": 1.1399,
+     "std": 0.176
+    },
+    "wall_s": {
+     "mean": 120.1067,
+     "std": 0.0125
+    }
+   }
+  },
+  "headline": {
+   "n": 23,
+   "doctrine_share": 1.0,
+   "critical_fill": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "gap": {
+    "mean": 1.004,
+    "std": 0.9974
+   },
+   "wall_s": {
+    "mean": 33.063,
+    "std": 34.0308
+   }
+  }
+ },
+ "stress": [
+  {
+   "variant": "overdemand",
+   "seed": 0,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "count_all",
+     "cov_24",
+     "cov_25",
+     "cov_26",
+     "cov_27",
+     "cov_28",
+     "cov_29",
+     "cov_3",
+     "cov_4",
+     "cov_5",
+     "cov_6",
+     "cov_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 回数上限\n- 充足できない必須枠: 当院 当直・救急 13枠（静的に割当可能な医師: 6名 = 過需要0, 過需要1, 過需要2 ほか）",
+    "proposals": [
+     {
+      "kind": "count",
+      "doctors": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "slots": [],
+      "cost": 360,
+      "description": "過需要0・過需要1・過需要2 ほか の当直/日勤の回数上限を +1 する（3 回の適用で充足可能）",
+      "verified": true,
+      "applied_steps": 3
+     },
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "cost": 100020,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "overdemand",
+   "seed": 1,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "count_all",
+     "cov_24",
+     "cov_25",
+     "cov_26",
+     "cov_27",
+     "cov_28",
+     "cov_29",
+     "cov_3",
+     "cov_4",
+     "cov_5",
+     "cov_6",
+     "cov_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 回数上限\n- 充足できない必須枠: 当院 当直・救急 13枠（静的に割当可能な医師: 6名 = 過需要0, 過需要1, 過需要2 ほか）",
+    "proposals": [
+     {
+      "kind": "count",
+      "doctors": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "slots": [],
+      "cost": 360,
+      "description": "過需要0・過需要1・過需要2 ほか の当直/日勤の回数上限を +1 する（3 回の適用で充足可能）",
+      "verified": true,
+      "applied_steps": 3
+     },
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "cost": 100020,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "overdemand",
+   "seed": 2,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "count_all",
+     "cov_24",
+     "cov_25",
+     "cov_26",
+     "cov_27",
+     "cov_28",
+     "cov_29",
+     "cov_3",
+     "cov_4",
+     "cov_5",
+     "cov_6",
+     "cov_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 回数上限\n- 充足できない必須枠: 当院 当直・救急 13枠（静的に割当可能な医師: 6名 = 過需要0, 過需要1, 過需要2 ほか）",
+    "proposals": [
+     {
+      "kind": "count",
+      "doctors": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "slots": [],
+      "cost": 360,
+      "description": "過需要0・過需要1・過需要2 ほか の当直/日勤の回数上限を +1 する（3 回の適用で充足可能）",
+      "verified": true,
+      "applied_steps": 3
+     },
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "cost": 100020,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "scarce",
+   "seed": 0,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "rest_0",
+     "skill_1",
+     "skill_2",
+     "skill_3",
+     "skill_4",
+     "skill_5",
+     "skill_6",
+     "skill_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 勤務間インターバル/連続勤務（救急医）\n- スキル要件（内科医1, 内科医2, 内科医3, 内科医4, 内科医5, 内科医6, 内科医7）\n- 充足できない必須枠: 当院 当直・救急 2枠（静的に割当可能な医師: 1名 = 救急医）",
+    "proposals": [
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       8,
+       9
+      ],
+      "cost": 100050,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     },
+     {
+      "kind": "rest",
+      "doctors": [
+       0
+      ],
+      "slots": [],
+      "cost": 50,
+      "description": "勤務間インターバル/連続勤務ルールを当月のみ停止する（代償休息の付与が前提）",
+      "verified": false
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "scarce",
+   "seed": 1,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "rest_0",
+     "skill_1",
+     "skill_2",
+     "skill_3",
+     "skill_4",
+     "skill_5",
+     "skill_6",
+     "skill_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 勤務間インターバル/連続勤務（救急医）\n- スキル要件（内科医1, 内科医2, 内科医3, 内科医4, 内科医5, 内科医6, 内科医7）\n- 充足できない必須枠: 当院 当直・救急 2枠（静的に割当可能な医師: 1名 = 救急医）",
+    "proposals": [
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       8,
+       9
+      ],
+      "cost": 100050,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     },
+     {
+      "kind": "rest",
+      "doctors": [
+       0
+      ],
+      "slots": [],
+      "cost": 50,
+      "description": "勤務間インターバル/連続勤務ルールを当月のみ停止する（代償休息の付与が前提）",
+      "verified": false
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "scarce",
+   "seed": 2,
+   "status": "INFEASIBLE",
+   "critical_fill": 0.0,
+   "violations": 0,
+   "diagnosis": {
+    "feasible": false,
+    "core": [
+     "rest_0",
+     "skill_1",
+     "skill_2",
+     "skill_3",
+     "skill_4",
+     "skill_5",
+     "skill_6",
+     "skill_7",
+     "cov_8",
+     "cov_9"
+    ],
+    "report": "【診断】必須枠の充足は不可能です（INFEASIBLE を証明済み）。\n競合しているルール群:\n- 勤務間インターバル/連続勤務（救急医）\n- スキル要件（内科医1, 内科医2, 内科医3, 内科医4, 内科医5, 内科医6, 内科医7）\n- 充足できない必須枠: 当院 当直・救急 2枠（静的に割当可能な医師: 1名 = 救急医）",
+    "proposals": [
+     {
+      "kind": "cov",
+      "doctors": [],
+      "slots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29
+      ],
+      "cost": 100000,
+      "description": "必須枠 30 枠を希望枠に格下げする（最終手段・施設側との交渉が必要）",
+      "verified": true,
+      "applied_steps": 1
+     },
+     {
+      "kind": "combined",
+      "doctors": [],
+      "slots": [
+       8,
+       9
+      ],
+      "cost": 100050,
+      "description": "上記の競合ルールをすべて同時に緩和する",
+      "verified": true
+     },
+     {
+      "kind": "rest",
+      "doctors": [
+       0
+      ],
+      "slots": [],
+      "cost": 50,
+      "description": "勤務間インターバル/連続勤務ルールを当月のみ停止する（代償休息の付与が前提）",
+      "verified": false
+     }
+    ],
+    "relaxation_restored_100": true
+   },
+   "doctrine_ok": true
+  },
+  {
+   "variant": "holiday",
+   "seed": 0,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "diagnosis": null,
+   "doctrine_ok": true
+  },
+  {
+   "variant": "holiday",
+   "seed": 1,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "diagnosis": null,
+   "doctrine_ok": true
+  },
+  {
+   "variant": "holiday",
+   "seed": 2,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "diagnosis": null,
+   "doctrine_ok": true
+  }
+ ],
+ "greedy": [
+  {
+   "seed": 0,
+   "solver": {
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 839000,
+    "burden_spread": 31.795,
+    "wall_s": 25.04
+   },
+   "greedy": {
+    "critical_fill": 0.8942,
+    "violations": 0,
+    "within_tier_pay_spread": 1130000,
+    "burden_spread": 29.325,
+    "wall_s": 3.79
+   }
+  },
+  {
+   "seed": 1,
+   "solver": {
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 1131000,
+    "burden_spread": 28.35,
+    "wall_s": 25.01
+   },
+   "greedy": {
+    "critical_fill": 0.945,
+    "violations": 0,
+    "within_tier_pay_spread": 520000,
+    "burden_spread": 21.875,
+    "wall_s": 3.4
+   }
+  },
+  {
+   "seed": 2,
+   "solver": {
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 845000,
+    "burden_spread": 24.7,
+    "wall_s": 24.98
+   },
+   "greedy": {
+    "critical_fill": 0.9608,
+    "violations": 0,
+    "within_tier_pay_spread": 683000,
+    "burden_spread": 26.3,
+    "wall_s": 5.23
+   }
+  }
+ ],
+ "rolling": [
+  {
+   "month_index": 0,
+   "year": 2027,
+   "month": 4,
+   "status": "FEASIBLE",
+   "wall_s": 24.96,
+   "gap": 1.324641638225256,
+   "critical_fill": 1.0,
+   "fill_rate": 0.9247311827956989,
+   "violations": 0,
+   "within_tier_pay_spread": 808000,
+   "burden_spread": 30.845
+  },
+  {
+   "month_index": 1,
+   "year": 2027,
+   "month": 5,
+   "status": "FEASIBLE",
+   "wall_s": 25.03,
+   "gap": 1.07584636506714,
+   "critical_fill": 1.0,
+   "fill_rate": 0.933649289099526,
+   "violations": 0,
+   "within_tier_pay_spread": 1261000,
+   "burden_spread": 52.0
+  },
+  {
+   "month_index": 2,
+   "year": 2027,
+   "month": 6,
+   "status": "FEASIBLE",
+   "wall_s": 24.96,
+   "gap": 1.3345454545454545,
+   "critical_fill": 1.0,
+   "fill_rate": 0.96875,
+   "violations": 0,
+   "within_tier_pay_spread": 900000,
+   "burden_spread": 67.38
+  }
+ ],
+ "montecarlo": {
+  "n_trials": 100,
+  "absence_rate": 0.02,
+  "rate_source": "registry assumption (confidence: low, 推定)",
+  "absorbed": 100,
+  "absorption_rate": 1.0,
+  "mean_changes_absorbed": 53.26,
+  "by_method": {
+   "standby": 3,
+   "resolve": 97,
+   "failed": 0
+  },
+  "expected_absences_per_month": 14.4
+ },
+ "pareto": {
+  "sweep": {
+   "points": [
+    {
+     "w_fair": 0.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 1143000,
+     "pref_rate": 0.925,
+     "burden_spread": 28.5,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 5.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 880000,
+     "pref_rate": 0.959,
+     "burden_spread": 20.695,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 20.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 1063000,
+     "pref_rate": 0.994,
+     "burden_spread": 31.74,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 60.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 1000000,
+     "pref_rate": 0.97,
+     "burden_spread": 24.0,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 150.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 940000,
+     "pref_rate": 0.983,
+     "burden_spread": 22.0,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 60.0,
+     "w_pref": 30.0,
+     "within_tier_pay_spread": 921000,
+     "pref_rate": 0.964,
+     "burden_spread": 23.2,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 20.0,
+     "w_pref": 2.0,
+     "within_tier_pay_spread": 1030000,
+     "pref_rate": 0.988,
+     "burden_spread": 31.74,
+     "critical_fill": 1.0,
+     "violations": 0
+    }
+   ],
+   "frontier": [
+    {
+     "w_fair": 5.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 880000,
+     "pref_rate": 0.959,
+     "burden_spread": 20.695,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 60.0,
+     "w_pref": 30.0,
+     "within_tier_pay_spread": 921000,
+     "pref_rate": 0.964,
+     "burden_spread": 23.2,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 150.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 940000,
+     "pref_rate": 0.983,
+     "burden_spread": 22.0,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 20.0,
+     "w_pref": 2.0,
+     "within_tier_pay_spread": 1030000,
+     "pref_rate": 0.988,
+     "burden_spread": 31.74,
+     "critical_fill": 1.0,
+     "violations": 0
+    },
+    {
+     "w_fair": 20.0,
+     "w_pref": 10.0,
+     "within_tier_pay_spread": 1063000,
+     "pref_rate": 0.994,
+     "burden_spread": 31.74,
+     "critical_fill": 1.0,
+     "violations": 0
+    }
+   ]
+  },
+  "policies": {
+   "seniority_priority": {
+    "status": "FEASIBLE",
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 1067000,
+    "by_rank": {
+     "大学院生": {
+      "doctors": 4,
+      "nights": 0,
+      "burden": 31.4,
+      "pay": 680000,
+      "premium_slots": 0,
+      "grind_slots": 0,
+      "pay_min": 160000,
+      "pay_max": 190000,
+      "pay_spread": 30000,
+      "pay_mean": 170000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.0,
+      "burden_per_10k_yen": 0.462
+     },
+     "医員・専攻医": {
+      "doctors": 6,
+      "nights": 28,
+      "burden": 155.69,
+      "pay": 2595000,
+      "premium_slots": 3,
+      "grind_slots": 4,
+      "pay_min": 315000,
+      "pay_max": 595000,
+      "pay_spread": 280000,
+      "pay_mean": 432500.0,
+      "premium_rate": 0.214,
+      "grind_rate": 0.174,
+      "burden_per_10k_yen": 0.6
+     },
+     "医員（専門医）": {
+      "doctors": 4,
+      "nights": 16,
+      "burden": 102.82,
+      "pay": 2085000,
+      "premium_slots": 2,
+      "grind_slots": 7,
+      "pay_min": 430000,
+      "pay_max": 580000,
+      "pay_spread": 150000,
+      "pay_mean": 521250.0,
+      "premium_rate": 0.143,
+      "grind_rate": 0.304,
+      "burden_per_10k_yen": 0.493
+     },
+     "助教": {
+      "doctors": 4,
+      "nights": 13,
+      "burden": 110.77,
+      "pay": 2275000,
+      "premium_slots": 5,
+      "grind_slots": 5,
+      "pay_min": 370000,
+      "pay_max": 765000,
+      "pay_spread": 395000,
+      "pay_mean": 568750.0,
+      "premium_rate": 0.357,
+      "grind_rate": 0.217,
+      "burden_per_10k_yen": 0.487
+     },
+     "講師": {
+      "doctors": 3,
+      "nights": 11,
+      "burden": 74.59,
+      "pay": 1485000,
+      "premium_slots": 1,
+      "grind_slots": 3,
+      "pay_min": 480000,
+      "pay_max": 520000,
+      "pay_spread": 40000,
+      "pay_mean": 495000.0,
+      "premium_rate": 0.071,
+      "grind_rate": 0.13,
+      "burden_per_10k_yen": 0.502
+     },
+     "准教授": {
+      "doctors": 2,
+      "nights": 10,
+      "burden": 57.95,
+      "pay": 962000,
+      "premium_slots": 0,
+      "grind_slots": 2,
+      "pay_min": 395000,
+      "pay_max": 567000,
+      "pay_spread": 172000,
+      "pay_mean": 481000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.087,
+      "burden_per_10k_yen": 0.602
+     },
+     "教授": {
+      "doctors": 1,
+      "nights": 4,
+      "burden": 26.1,
+      "pay": 410000,
+      "premium_slots": 0,
+      "grind_slots": 2,
+      "pay_min": 410000,
+      "pay_max": 410000,
+      "pay_spread": 0,
+      "pay_mean": 410000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.087,
+      "burden_per_10k_yen": 0.637
+     }
+    }
+   },
+   "burden_equalized": {
+    "status": "FEASIBLE",
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 1107000,
+    "by_rank": {
+     "大学院生": {
+      "doctors": 4,
+      "nights": 0,
+      "burden": 49.17,
+      "pay": 1080000,
+      "premium_slots": 0,
+      "grind_slots": 0,
+      "pay_min": 230000,
+      "pay_max": 340000,
+      "pay_spread": 110000,
+      "pay_mean": 270000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.0,
+      "burden_per_10k_yen": 0.455
+     },
+     "医員・専攻医": {
+      "doctors": 6,
+      "nights": 31,
+      "burden": 158.87,
+      "pay": 2580000,
+      "premium_slots": 2,
+      "grind_slots": 7,
+      "pay_min": 335000,
+      "pay_max": 560000,
+      "pay_spread": 225000,
+      "pay_mean": 430000.0,
+      "premium_rate": 0.143,
+      "grind_rate": 0.304,
+      "burden_per_10k_yen": 0.616
+     },
+     "医員（専門医）": {
+      "doctors": 4,
+      "nights": 14,
+      "burden": 109.09,
+      "pay": 2770000,
+      "premium_slots": 9,
+      "grind_slots": 5,
+      "pay_min": 440000,
+      "pay_max": 1080000,
+      "pay_spread": 640000,
+      "pay_mean": 692500.0,
+      "premium_rate": 0.643,
+      "grind_rate": 0.217,
+      "burden_per_10k_yen": 0.394
+     },
+     "助教": {
+      "doctors": 4,
+      "nights": 14,
+      "burden": 97.43,
+      "pay": 1815000,
+      "premium_slots": 1,
+      "grind_slots": 7,
+      "pay_min": 390000,
+      "pay_max": 500000,
+      "pay_spread": 110000,
+      "pay_mean": 453750.0,
+      "premium_rate": 0.071,
+      "grind_rate": 0.304,
+      "burden_per_10k_yen": 0.537
+     },
+     "講師": {
+      "doctors": 3,
+      "nights": 14,
+      "burden": 77.13,
+      "pay": 1270000,
+      "premium_slots": 0,
+      "grind_slots": 3,
+      "pay_min": 420000,
+      "pay_max": 430000,
+      "pay_spread": 10000,
+      "pay_mean": 423333.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.13,
+      "burden_per_10k_yen": 0.607
+     },
+     "准教授": {
+      "doctors": 2,
+      "nights": 8,
+      "burden": 58.06,
+      "pay": 982000,
+      "premium_slots": 1,
+      "grind_slots": 1,
+      "pay_min": 485000,
+      "pay_max": 497000,
+      "pay_spread": 12000,
+      "pay_mean": 491000.0,
+      "premium_rate": 0.071,
+      "grind_rate": 0.043,
+      "burden_per_10k_yen": 0.591
+     },
+     "教授": {
+      "doctors": 1,
+      "nights": 1,
+      "burden": 23.37,
+      "pay": 374000,
+      "premium_slots": 0,
+      "grind_slots": 0,
+      "pay_min": 374000,
+      "pay_max": 374000,
+      "pay_spread": 0,
+      "pay_mean": 374000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.0,
+      "burden_per_10k_yen": 0.625
+     }
+    }
+   },
+   "hybrid": {
+    "status": "FEASIBLE",
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_pay_spread": 523000,
+    "by_rank": {
+     "大学院生": {
+      "doctors": 4,
+      "nights": 0,
+      "burden": 47.97,
+      "pay": 1035000,
+      "premium_slots": 0,
+      "grind_slots": 0,
+      "pay_min": 230000,
+      "pay_max": 290000,
+      "pay_spread": 60000,
+      "pay_mean": 258750.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.0,
+      "burden_per_10k_yen": 0.463
+     },
+     "医員・専攻医": {
+      "doctors": 6,
+      "nights": 30,
+      "burden": 158.4,
+      "pay": 2625000,
+      "premium_slots": 3,
+      "grind_slots": 7,
+      "pay_min": 380000,
+      "pay_max": 475000,
+      "pay_spread": 95000,
+      "pay_mean": 437500.0,
+      "premium_rate": 0.214,
+      "grind_rate": 0.304,
+      "burden_per_10k_yen": 0.603
+     },
+     "医員（専門医）": {
+      "doctors": 4,
+      "nights": 15,
+      "burden": 101.59,
+      "pay": 2375000,
+      "premium_slots": 6,
+      "grind_slots": 2,
+      "pay_min": 535000,
+      "pay_max": 660000,
+      "pay_spread": 125000,
+      "pay_mean": 593750.0,
+      "premium_rate": 0.429,
+      "grind_rate": 0.087,
+      "burden_per_10k_yen": 0.428
+     },
+     "助教": {
+      "doctors": 4,
+      "nights": 15,
+      "burden": 103.85,
+      "pay": 2050000,
+      "premium_slots": 2,
+      "grind_slots": 4,
+      "pay_min": 440000,
+      "pay_max": 565000,
+      "pay_spread": 125000,
+      "pay_mean": 512500.0,
+      "premium_rate": 0.143,
+      "grind_rate": 0.174,
+      "burden_per_10k_yen": 0.507
+     },
+     "講師": {
+      "doctors": 3,
+      "nights": 11,
+      "burden": 80.33,
+      "pay": 1665000,
+      "premium_slots": 0,
+      "grind_slots": 5,
+      "pay_min": 490000,
+      "pay_max": 605000,
+      "pay_spread": 115000,
+      "pay_mean": 555000.0,
+      "premium_rate": 0.0,
+      "grind_rate": 0.217,
+      "burden_per_10k_yen": 0.482
+     },
+     "准教授": {
+      "doctors": 2,
+      "nights": 9,
+      "burden": 63.32,
+      "pay": 1197000,
+      "premium_slots": 2,
+      "grind_slots": 4,
+      "pay_min": 597000,
+      "pay_max": 600000,
+      "pay_spread": 3000,
+      "pay_mean": 598500.0,
+      "premium_rate": 0.143,
+      "grind_rate": 0.174,
+      "burden_per_10k_yen": 0.529
+     },
+     "教授": {
+      "doctors": 1,
+      "nights": 2,
+      "burden": 26.42,
+      "pay": 434000,
+      "premium_slots": 1,
+      "grind_slots": 1,
+      "pay_min": 434000,
+      "pay_max": 434000,
+      "pay_spread": 0,
+      "pay_mean": 434000.0,
+      "premium_rate": 0.071,
+      "grind_rate": 0.043,
+      "burden_per_10k_yen": 0.609
+     }
+    }
+   }
+  }
+ },
+ "tuning": {
+  "targets": {
+   "max_within_tier_spread_pct": 30.0,
+   "min_pref_rate": 0.9
+  },
+  "tuned": {
+   "w_fair": 20.0,
+   "w_pref": 10.0
+  },
+  "achieved": {
+   "weights": {
+    "w_fair": 20.0,
+    "w_pref": 10.0
+   },
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "within_tier_spread_pct": 8.2,
+   "pref_rate": 0.96,
+   "burden_spread": 13.8
+  },
+  "pareto_points": [
+   {
+    "weights": {
+     "w_fair": 20.0,
+     "w_pref": 10.0
+    },
+    "status": "FEASIBLE",
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_spread_pct": 8.2,
+    "pref_rate": 0.96,
+    "burden_spread": 13.8
+   },
+   {
+    "weights": {
+     "w_fair": 60.0,
+     "w_pref": 10.0
+    },
+    "status": "FEASIBLE",
+    "critical_fill": 1.0,
+    "violations": 0,
+    "within_tier_spread_pct": 19.7,
+    "pref_rate": 0.99,
+    "burden_spread": 14.7
+   }
+  ],
+  "n_evaluated": 14
+ },
+ "nl": {
+  "n_cases": 100,
+  "in_grammar": {
+   "n": 85,
+   "ok": 85,
+   "accuracy": 1.0
+  },
+  "out_of_grammar": {
+   "n": 15,
+   "ok": 15,
+   "reported_rate": 1.0
+  },
+  "per_category": {
+   "unavailable_weekdays": {
+    "n": 20,
+    "ok": 20
+   },
+   "night_ok_weekdays": {
+    "n": 10,
+    "ok": 10
+   },
+   "pref_off_days": {
+    "n": 15,
+    "ok": 15
+   },
+   "max_nights": {
+    "n": 10,
+    "ok": 10
+   },
+   "no_day_after_night": {
+    "n": 10,
+    "ok": 10
+   },
+   "weekly_pattern": {
+    "n": 20,
+    "ok": 20
+   },
+   "out_of_grammar": {
+    "n": 15,
+    "ok": 15
+   }
+  },
+  "failures": []
+ },
+ "audit": {
+  "checks": [
+   {
+    "id": "A1-pay-anchor",
+    "pass": true,
+    "detail": "派遣当直単価の中央値 80000 円（アンカー10万円・市場レンジ6万-15万円）"
+   },
+   {
+    "id": "A2-dept-hours-reference",
+    "pass": true,
+    "detail": "照合先（厚労省H29）: 最長 産婦人科 22.8h/週, 最短 放射線科 10.2h/週 -- 生成器の科別需要重みはこの順序と矛盾しないこと"
+   },
+   {
+    "id": "A3-permit-accounting",
+    "pass": true,
+    "detail": "許可施設の寝当直 算入 5.0h / 無許可 16.0h"
+   },
+   {
+    "id": "A4-pool-composition",
+    "pass": true,
+    "detail": "職位構成の登録重みとの最大偏差 0.023（実測 ['0.17', '0.25', '0.17', '0.17', '0.12', '0.08', '0.04']）"
+   },
+   {
+    "id": "A5-absence-repair",
+    "pass": true,
+    "detail": "吸収率 100% (12 試行, 欠勤率 0.02 は推定)"
+   },
+   {
+    "id": "A6-diagnosis-path",
+    "pass": true,
+    "detail": "希少スキル stress: status=INFEASIBLE, core=10 件"
+   }
+  ],
+  "all_pass": true
+ },
+ "external": {
+  "inrc": {
+   "instance": "INRC1-S01 (XESTT archive, sprint)",
+   "n_doctors": 10,
+   "n_slots": 152,
+   "status": "OPTIMAL",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "wall_s": 26.45,
+   "best_known_literature_S01": 56,
+   "comparability": "NOT commensurable: the literature value is the full INRC-I weighted soft cost; ours is hard coverage on the documented subset"
+  },
+  "minizinc": {
+   "instance": "MiniZinc physician-scheduling instance17_oneweek_real.json",
+   "n_doctors": 26,
+   "n_slots": 89,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "wall_s": 45.02,
+   "comparability": "coverage on the documented subset only; the MiniZinc objective is not computed"
+  }
+ },
+ "ppo_numpy": {
+  "train_episodes": 200,
+  "train_s": 14.8,
+  "final50_mean_reward": 30.39,
+  "rows": [
+   {
+    "instance": 0,
+    "ppo_critical_fill": 1.0,
+    "ppo_violations": 0,
+    "ppo_proxy": 2380.0,
+    "sat_critical_fill": 1.0,
+    "sat_proxy": 440.0
+   },
+   {
+    "instance": 1,
+    "ppo_critical_fill": 1.0,
+    "ppo_violations": 0,
+    "ppo_proxy": 3300.0,
+    "sat_critical_fill": 1.0,
+    "sat_proxy": 460.0
+   },
+   {
+    "instance": 2,
+    "ppo_critical_fill": 0.8889,
+    "ppo_violations": 0,
+    "ppo_proxy": 2002350.0,
+    "sat_critical_fill": 1.0,
+    "sat_proxy": 520.0
+   }
+  ]
+ },
+ "rolling_note": "re-run after the solver CAP rounding fix (ceil); the first run showed 1 CAP violation in months 2-3 from round-half rounding of fractional baselines",
+ "suite_note": "re-run after the solver CAP rounding fix (ceil); first run had CAP violations in 2/10 small and 4/10 medium rosters"
+}

@@ -1,0 +1,16 @@
+# ゼロコンフィグ・サンプル: 病院当直表型
+#   python -m src.cli --config samples/hospital.toml --yes
+
+[scenario]
+template = "hospital"   # 単一病院の当直（毎夜）＋日直（週末）
+seed = 42
+
+[slots]
+day_hours = 8
+night_hours = 16
+
+[limits]
+max_consecutive_days = 6
+
+[weights]
+profile = "公平重視"

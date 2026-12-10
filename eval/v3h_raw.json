@@ -1,0 +1,125 @@
+{
+ "protocol": "train seeds 100-103, test seeds 200-202, PPO episodes 300 (torch arm, CPU)",
+ "arms": {
+  "cp_sat": [
+   {
+    "instance": 0,
+    "inference_wall_s": 0.642,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 440.0,
+    "status": "OPTIMAL"
+   },
+   {
+    "instance": 1,
+    "inference_wall_s": 10.004,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 440.0,
+    "status": "FEASIBLE"
+   },
+   {
+    "instance": 2,
+    "inference_wall_s": 0.318,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 520.0,
+    "status": "OPTIMAL"
+   }
+  ],
+  "ppo_pure_fixed": [
+   {
+    "instance": 0,
+    "inference_wall_s": 0.004,
+    "critical_fill": 0.9474,
+    "fill": 0.9667,
+    "violations": 0,
+    "proxy": 1002690.0
+   },
+   {
+    "instance": 1,
+    "inference_wall_s": 0.004,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 3030.0
+   },
+   {
+    "instance": 2,
+    "inference_wall_s": 0.003,
+    "critical_fill": 0.9444,
+    "fill": 0.9688,
+    "violations": 0,
+    "proxy": 1002380.0
+   }
+  ],
+  "bc_only": [
+   {
+    "instance": 0,
+    "inference_wall_s": 0.005,
+    "critical_fill": 0.9474,
+    "fill": 0.9667,
+    "violations": 0,
+    "proxy": 1002580.0
+   },
+   {
+    "instance": 1,
+    "inference_wall_s": 0.005,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 2570.0
+   },
+   {
+    "instance": 2,
+    "inference_wall_s": 0.004,
+    "critical_fill": 0.8889,
+    "fill": 0.9375,
+    "violations": 0,
+    "proxy": 2002450.0
+   }
+  ],
+  "distilled": [
+   {
+    "instance": 0,
+    "inference_wall_s": 0.005,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 2570.0
+   },
+   {
+    "instance": 1,
+    "inference_wall_s": 0.006,
+    "critical_fill": 1.0,
+    "fill": 1.0,
+    "violations": 0,
+    "proxy": 2190.0
+   },
+   {
+    "instance": 2,
+    "inference_wall_s": 0.004,
+    "critical_fill": 0.9444,
+    "fill": 0.9688,
+    "violations": 0,
+    "proxy": 1002240.0
+   }
+  ]
+ },
+ "ppo_pure_train_wall_s": 32.9,
+ "dataset": {
+  "instances": 4,
+  "solved": 4,
+  "pairs": 133,
+  "truncated": 0
+ },
+ "bc": {
+  "pairs": 133,
+  "final_loss": 2.0179,
+  "wall_s": 8.7
+ },
+ "distilled_train_wall_s": 22.4
+}

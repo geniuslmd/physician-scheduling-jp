@@ -1,0 +1,236 @@
+[
+ {
+  "case": "uncoverable_critical",
+  "class": "contradiction",
+  "expected_route": "diagnosis",
+  "issues": [
+   {
+    "code": "UNCOVERABLE_CRITICAL",
+    "severity": "error",
+    "message": "必須枠 0（3日 H 当直・救急）を静的に担当できる医師が 0 名です",
+    "context": {
+     "slot": 0,
+     "day": 3,
+     "site": "H",
+     "slot_class": "当直・救急"
+    }
+   }
+  ],
+  "route": "diagnosis",
+  "extra": {
+   "diagnosis_feasible": false,
+   "n_proposals": 1
+  },
+  "passed": true
+ },
+ {
+  "case": "capacity_shortfall",
+  "class": "contradiction",
+  "expected_route": "diagnosis",
+  "issues": [
+   {
+    "code": "CAPACITY_SHORTFALL",
+    "severity": "error",
+    "message": "必須の当直/ブロック 10 件に対し、医師全員の当直上限合計は 3 件です",
+    "context": {
+     "demand": 10,
+     "capacity": 3
+    }
+   }
+  ],
+  "route": "diagnosis",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "fixed_conflict_posting",
+  "class": "contradiction",
+  "expected_route": "diagnosis",
+  "issues": [
+   {
+    "code": "FIXED_CONFLICT",
+    "severity": "error",
+    "message": "固定割当（枠 0 → DrA）が適格条件と矛盾します（赴任中または静的に割当不可）",
+    "context": {
+     "slot": 0,
+     "doctor": 0
+    }
+   },
+   {
+    "code": "UNCOVERABLE_CRITICAL",
+    "severity": "error",
+    "message": "必須枠 0（3日 H 当直・救急）を静的に担当できる医師が 0 名です",
+    "context": {
+     "slot": 0,
+     "day": 3,
+     "site": "H",
+     "slot_class": "当直・救急"
+    }
+   }
+  ],
+  "route": "diagnosis",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "midmonth_leave_uncoverable",
+  "class": "contradiction",
+  "expected_route": "diagnosis",
+  "issues": [
+   {
+    "code": "UNCOVERABLE_CRITICAL",
+    "severity": "error",
+    "message": "必須枠 0（3日 H 当直・救急）を静的に担当できる医師が 0 名です",
+    "context": {
+     "slot": 0,
+     "day": 3,
+     "site": "H",
+     "slot_class": "当直・救急"
+    }
+   }
+  ],
+  "route": "diagnosis",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "missing_field",
+  "class": "malformed",
+  "expected_route": "reject",
+  "issues": [
+   {
+    "code": "MISSING_FIELD",
+    "severity": "error",
+    "message": "必須フィールド skills がありません",
+    "context": {
+     "field": "skills"
+    }
+   },
+   {
+    "code": "MISSING_FIELD",
+    "severity": "error",
+    "message": "必須フィールド baseline_overtime_h がありません",
+    "context": {
+     "field": "baseline_overtime_h"
+    }
+   }
+  ],
+  "route": "reject",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "out_of_range_values",
+  "class": "malformed",
+  "expected_route": "reject",
+  "issues": [
+   {
+    "code": "OUT_OF_RANGE",
+    "severity": "error",
+    "message": "本業の既消費時間外が範囲外です（値: -5.0h、想定 0–250h）",
+    "context": {
+     "field": "baseline_overtime_h",
+     "value": -5.0
+    }
+   },
+   {
+    "code": "OUT_OF_RANGE",
+    "severity": "error",
+    "message": "max_nights は 0–31 の整数か None です（値: 99）",
+    "context": {
+     "field": "max_nights",
+     "value": 99
+    }
+   },
+   {
+    "code": "OUT_OF_RANGE",
+    "severity": "error",
+    "message": "unavailable_weekdays の曜日は 0–6 です（不正値: [9]）",
+    "context": {
+     "field": "unavailable_weekdays",
+     "value": [
+      9
+     ]
+    }
+   }
+  ],
+  "route": "reject",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "bad_level",
+  "class": "malformed",
+  "expected_route": "reject",
+  "issues": [
+   {
+    "code": "OUT_OF_RANGE",
+    "severity": "error",
+    "message": "水準は A か B のみです（値: Z）",
+    "context": {
+     "field": "level",
+     "value": "Z"
+    }
+   }
+  ],
+  "route": "reject",
+  "extra": {},
+  "passed": true
+ },
+ {
+  "case": "nl_conflicting_updates",
+  "class": "nl_conflict",
+  "expected_route": "reject",
+  "issues": [
+   {
+    "code": "CONFLICTING_UPDATES",
+    "severity": "error",
+    "message": "田中 の night_ok_weekdays に矛盾する指定があります（「田中の当直は月曜だけ大丈夫です」/「田中の当直は火曜だけ大丈夫です」）。適用せず確認に戻します",
+    "context": {
+     "doctor": "田中",
+     "field": "night_ok_weekdays",
+     "values": [
+      "[0]",
+      "[1]"
+     ]
+    }
+   }
+  ],
+  "route": "reject",
+  "extra": {
+   "n_updates": 2,
+   "unparsed": []
+  },
+  "passed": true
+ },
+ {
+  "case": "nl_duplicate_updates",
+  "class": "nl_conflict",
+  "expected_route": "ok",
+  "issues": [
+   {
+    "code": "DUPLICATE_UPDATE",
+    "severity": "warning",
+    "message": "田中 の unavailable_weekdays が重複指定されています（同内容）",
+    "context": {
+     "doctor": "田中",
+     "field": "unavailable_weekdays"
+    }
+   }
+  ],
+  "route": "ok",
+  "extra": {
+   "n_updates": 2
+  },
+  "passed": true
+ },
+ {
+  "case": "clean_control",
+  "class": "control",
+  "expected_route": "ok",
+  "route": "ok",
+  "issues": [],
+  "extra": {},
+  "passed": true
+ }
+]

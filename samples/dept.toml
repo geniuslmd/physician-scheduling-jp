@@ -1,0 +1,16 @@
+# ゼロコンフィグ・サンプル: 診療科シフト型
+#   python -m src.cli --config samples/dept.toml --yes
+
+[scenario]
+template = "dept"       # 単一診療科の平日日勤シフト
+seed = 42
+
+[slots]
+day_hours = 8
+night_hours = 16
+
+[limits]
+max_consecutive_days = 5
+
+[weights]
+profile = "希望重視"

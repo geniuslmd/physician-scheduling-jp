@@ -1,0 +1,767 @@
+{
+ "accuracy": 0.11,
+ "ok": 11,
+ "n": 100,
+ "failures": [
+  {
+   "sentence": "田中は火曜は無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は木曜、ダメです",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋先生、月曜は派遣無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は水曜は出られません",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は金曜は無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤、土曜はダメです",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は日曜は出られません",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "伊藤は月曜は無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中先生は水曜、派遣無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は火曜は無理です",
+   "category": "colloquial_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "火曜と金曜は、田中先生は派遣不可です",
+   "category": "reordered_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "水曜は、佐藤は派遣不可です",
+   "category": "reordered_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "月曜と木曜は高橋は不可です",
+   "category": "reordered_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "金曜は、伊藤は無理です",
+   "category": "reordered_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "土曜と日曜は田中は派遣不可です",
+   "category": "reordered_unavailable",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "佐藤、木曜無理",
+   "category": "elliptical",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤、水曜不可",
+   "category": "elliptical",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は月曜無理",
+   "category": "elliptical",
+   "expected": "unavailable_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋の当直は水曜しかできません",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は当直、月曜と木曜だけ大丈夫です",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "佐藤の当直は火曜しか無理",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "伊藤は当直は土曜だけ可です",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は当直、金曜だけ大丈夫です",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "佐藤は当直は水曜と金曜だけOKです",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "伊藤の当直は日曜しかできない",
+   "category": "colloquial_night_ok",
+   "expected": "night_ok_weekdays",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は15日、お休み希望です",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は第3水曜は休ませてください",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "高橋、20日休み希望",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は第2土曜、お休みでお願いします",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "田中は10日は休みでお願いします",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は第1月曜は休ませてほしいです",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は25日、お休み希望です",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は第4金曜は休ませてください",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は8日はお休み希望です",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は第2日曜、休み希望です",
+   "category": "colloquial_pref_off",
+   "expected": "pref_off_days",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中の当直は月3回まででお願いします",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は当直月4回が限界です",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋の当直は月2回以内で",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "伊藤は当直は月5回までで",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は当直月3回が限界",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤の当直は月4回以内です",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は当直月2回まででお願いします",
+   "category": "colloquial_max_nights",
+   "expected": "max_nights",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は当直明けは休ませてください",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は当直明けも大丈夫です",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は当直明けの日直は無理です",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は当直明けは休みでお願いします",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は当直明けも問題ないです",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は当直明けは日直不可です",
+   "category": "day_after_night_colloquial",
+   "expected": "no_day_after_night",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "佐藤は木曜午後、カンファレンスがあります",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は水曜の午後は研究です",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は火曜の午前中は講義があります",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は月曜午前、手術があります",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "田中は金曜の午前はカンファレンスです",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は火曜午後、研究があります",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は木曜の午後は手術です",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "佐藤は毎週月曜は研究の日です",
+   "category": "recurring_colloquial",
+   "expected": "weekly_pattern",
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は火曜は派遣不可で、当直は月3回まで",
+   "category": "compound",
+   "expected": [
+    "max_nights",
+    "unavailable_weekdays"
+   ],
+   "ok": false,
+   "updates": [
+    {
+     "doctor": "田中",
+     "field": "max_nights",
+     "value": 3,
+     "source": "(ollama)"
+    }
+   ],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は木曜午前は外来で、15日は希望休",
+   "category": "compound",
+   "expected": [
+    "pref_off_days",
+    "weekly_pattern"
+   ],
+   "ok": false,
+   "updates": [],
+   "llm_error": true
+  },
+  {
+   "sentence": "高橋は当直明けは休ませてください、金曜は派遣不可",
+   "category": "compound",
+   "expected": [
+    "no_day_after_night",
+    "unavailable_weekdays"
+   ],
+   "ok": false,
+   "updates": [
+    {
+     "doctor": "高橋",
+     "field": "night_ok_weekdays",
+     "value": [
+      5
+     ],
+     "source": "(ollama)"
+    }
+   ],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は第2土曜は希望休で、当直は水曜のみ可",
+   "category": "compound",
+   "expected": [
+    "night_ok_weekdays",
+    "pref_off_days"
+   ],
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は先週の火曜は休みました",
+   "category": "trap_past",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は昨日当直でした",
+   "category": "trap_past",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は先月は当直を5回しました",
+   "category": "trap_past",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は先週の金曜に当直した",
+   "category": "trap_past",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は3日連続で当直しました",
+   "category": "trap_past",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は火曜、大丈夫ですか？",
+   "category": "trap_question",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は当直できますか",
+   "category": "trap_question",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は水曜は当直可能ですか",
+   "category": "trap_question",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は第2土曜は休めますか",
+   "category": "trap_question",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は来週の火曜は当直ですか",
+   "category": "trap_question",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "雨の日は田中は休みたいです",
+   "category": "trap_conditional",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "忙しくなければ佐藤は当直します",
+   "category": "trap_conditional",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は体調が悪ければ休みます",
+   "category": "trap_conditional",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は都合がつけば火曜も当直できます",
+   "category": "trap_conditional",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中の給与は高いです",
+   "category": "trap_other_attribute",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤の住所は東京です",
+   "category": "trap_other_attribute",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は車通勤です",
+   "category": "trap_other_attribute",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は英語が得意です",
+   "category": "trap_other_attribute",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は学会で発表します",
+   "category": "trap_other_attribute",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は10日は絶対休みます",
+   "category": "trap_ambiguous",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は火曜はきついです",
+   "category": "trap_ambiguous",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は当直は月3回くらいがいいです",
+   "category": "trap_ambiguous",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は3日連続で休み希望です",
+   "category": "trap_duration",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は2週間連続で当直不可です",
+   "category": "trap_duration",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は火曜は当直希望です",
+   "category": "trap_positive_request",
+   "expected": null,
+   "ok": false,
+   "updates": [
+    {
+     "doctor": "田中",
+     "field": "night_ok_weekdays",
+     "value": [
+      2
+     ],
+     "source": "(ollama)"
+    }
+   ],
+   "llm_error": false
+  },
+  {
+   "sentence": "佐藤は月曜の当直がしたいです",
+   "category": "trap_positive_request",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "高橋は週末の当直を増やしたいです",
+   "category": "trap_positive_request",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "伊藤は外来を増やしたいです",
+   "category": "trap_positive_request",
+   "expected": null,
+   "ok": false,
+   "updates": [],
+   "llm_error": false
+  },
+  {
+   "sentence": "田中は金曜の外来を担当したいです",
+   "category": "trap_positive_request",
+   "expected": null,
+   "ok": false,
+   "updates": [
+    {
+     "doctor": "田中",
+     "field": "weekly_pattern",
+     "value": {
+      "weekday": 5,
+      "part": "FULL",
+      "label": "外来"
+     },
+     "source": "(ollama)"
+    }
+   ],
+   "llm_error": false
+  }
+ ]
+}

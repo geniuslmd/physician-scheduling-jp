@@ -1,0 +1,37 @@
+# ゼロコンフィグ・サンプル: 医局派遣型
+# このファイルだけで実行できます（編集不要）:
+#   python -m src.cli --config samples/dispatch.toml --yes
+# 施設固有の設定はすべてこの1ファイルに集約されます。
+
+[scenario]
+template = "dispatch"   # 医局派遣型（大学→地域病院、工時は全施設通算）
+seed = 42
+# 規模はパラメータ（LIU: 60名 x 30-40施設 = 地方型が既定スケール）
+n_doctors = 24
+n_sites = 4
+profile = "地方型"      # 地方型 / 都市型（domain-structure.md §8.5）
+
+[policy]
+premium_policy = "seniority_priority"  # seniority_priority / burden_equalized / hybrid
+
+[targets]
+# 重み自動調諧（src/tuning.py）の政策目標
+max_within_tier_spread_pct = 30.0
+min_pref_rate = 0.9
+
+[slots]
+day_hours = 8           # 日直の時間外相当（時間）
+night_hours = 16        # 当直の時間外相当（時間）
+
+[rules]
+# 働き方改革の法定コア（skill_match / no_overlap / post_night_rest /
+# consecutive_days / overtime_cap）は既定で全て有効です。
+# ここに書くのは差分だけです。
+experience_mix = false  # 任意ルール: 経験ミックス
+day_pattern = false     # 任意ルール: 日勤の固定曜日パターン
+
+[limits]
+max_consecutive_days = 6
+
+[weights]
+profile = "充足率重視"   # 充足率重視 / 公平重視 / 希望重視

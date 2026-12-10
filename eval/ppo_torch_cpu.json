@@ -1,0 +1,1 @@
+{"arm": "ppo_torch", "device": "CPU", "episodes": 300, "train_s": 29.4, "ppo": {"fill": 1.0, "critical_fill": 1.0, "violations": 0, "proxy": 300}, "greedy_reference": {"fill": 1.0, "critical_fill": 1.0, "violations": 0, "proxy": 100}, "curve_first50": 908.2, "curve_last50": 961.6}

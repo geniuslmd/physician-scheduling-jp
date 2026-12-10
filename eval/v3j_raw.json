@@ -1,0 +1,352 @@
+{
+ "scale": "medium (24 doctors x 4 sites), 12 months, seed 42, 25s/month",
+ "annual_caps_h": {
+  "A": 960.0,
+  "B": 1860.0
+ },
+ "all_doctrine_ok": true,
+ "months": [
+  {
+   "month_index": 0,
+   "year": 2027,
+   "month": 4,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1150000,
+   "cumulative_within_tier_pay_spread": 1150000,
+   "min_annual_headroom_h": 880.0,
+   "annual_cap_binding": [],
+   "wall_s": 24.96
+  },
+  {
+   "month_index": 1,
+   "year": 2027,
+   "month": 5,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1361000,
+   "cumulative_within_tier_pay_spread": 1753000,
+   "min_annual_headroom_h": 800.0,
+   "annual_cap_binding": [],
+   "wall_s": 25.05
+  },
+  {
+   "month_index": 2,
+   "year": 2027,
+   "month": 6,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1215000,
+   "cumulative_within_tier_pay_spread": 1342000,
+   "min_annual_headroom_h": 720.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.97
+  },
+  {
+   "month_index": 3,
+   "year": 2027,
+   "month": 7,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 806000,
+   "cumulative_within_tier_pay_spread": 1814000,
+   "min_annual_headroom_h": 640.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.97
+  },
+  {
+   "month_index": 4,
+   "year": 2027,
+   "month": 8,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1470000,
+   "cumulative_within_tier_pay_spread": 641000,
+   "min_annual_headroom_h": 560.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.97
+  },
+  {
+   "month_index": 5,
+   "year": 2027,
+   "month": 9,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 907000,
+   "cumulative_within_tier_pay_spread": 1474000,
+   "min_annual_headroom_h": 480.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.99
+  },
+  {
+   "month_index": 6,
+   "year": 2027,
+   "month": 10,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 820000,
+   "cumulative_within_tier_pay_spread": 1360000,
+   "min_annual_headroom_h": 400.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.96
+  },
+  {
+   "month_index": 7,
+   "year": 2027,
+   "month": 11,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1028000,
+   "cumulative_within_tier_pay_spread": 2155000,
+   "min_annual_headroom_h": 320.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.98
+  },
+  {
+   "month_index": 8,
+   "year": 2027,
+   "month": 12,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 912000,
+   "cumulative_within_tier_pay_spread": 2531000,
+   "min_annual_headroom_h": 240.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.99
+  },
+  {
+   "month_index": 9,
+   "year": 2028,
+   "month": 1,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1045000,
+   "cumulative_within_tier_pay_spread": 3134000,
+   "min_annual_headroom_h": 160.7,
+   "annual_cap_binding": [],
+   "wall_s": 24.95
+  },
+  {
+   "month_index": 10,
+   "year": 2028,
+   "month": 2,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 1368000,
+   "cumulative_within_tier_pay_spread": 1958000,
+   "min_annual_headroom_h": 80.7,
+   "annual_cap_binding": [],
+   "wall_s": 25.0
+  },
+  {
+   "month_index": 11,
+   "year": 2028,
+   "month": 3,
+   "status": "FEASIBLE",
+   "critical_fill": 1.0,
+   "violations": 0,
+   "doctrine_ok": true,
+   "within_tier_pay_spread": 998000,
+   "cumulative_within_tier_pay_spread": 2472000,
+   "min_annual_headroom_h": 0.7,
+   "annual_cap_binding": [
+    {
+     "doctor": "田中直子",
+     "level": "A",
+     "cum_h": 949.1,
+     "headroom_h": 10.9,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "山口健一",
+     "level": "A",
+     "cum_h": 940.0,
+     "headroom_h": 20.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "山本千尋",
+     "level": "A",
+     "cum_h": 942.0,
+     "headroom_h": 18.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "松本大輔",
+     "level": "A",
+     "cum_h": 929.0,
+     "headroom_h": 31.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "佐々木誠",
+     "level": "A",
+     "cum_h": 955.0,
+     "headroom_h": 5.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "山口浩",
+     "level": "A",
+     "cum_h": 951.1,
+     "headroom_h": 8.9,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "小林拓也",
+     "level": "A",
+     "cum_h": 950.0,
+     "headroom_h": 10.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "佐々木直子",
+     "level": "A",
+     "cum_h": 944.3,
+     "headroom_h": 15.7,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "鈴木千尋",
+     "level": "A",
+     "cum_h": 924.2,
+     "headroom_h": 35.8,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "加藤誠",
+     "level": "A",
+     "cum_h": 937.0,
+     "headroom_h": 23.0,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "中村浩",
+     "level": "A",
+     "cum_h": 942.7,
+     "headroom_h": 17.3,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "渡辺翔太",
+     "level": "A",
+     "cum_h": 938.2,
+     "headroom_h": 21.8,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "山田修",
+     "level": "A",
+     "cum_h": 941.6,
+     "headroom_h": 18.4,
+     "monthly_cap_h": 80.0
+    },
+    {
+     "doctor": "中村拓也",
+     "level": "A",
+     "cum_h": 959.3,
+     "headroom_h": 0.7,
+     "monthly_cap_h": 80.0
+    }
+   ],
+   "wall_s": 24.97
+  }
+ ],
+ "rest_debt": [
+  {
+   "month_index": 0,
+   "year": 2027,
+   "month": 4,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 1,
+   "year": 2027,
+   "month": 5,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 2,
+   "year": 2027,
+   "month": 6,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 3,
+   "year": 2027,
+   "month": 7,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 4,
+   "year": 2027,
+   "month": 8,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 5,
+   "year": 2027,
+   "month": 9,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 6,
+   "year": 2027,
+   "month": 10,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 7,
+   "year": 2027,
+   "month": 11,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 8,
+   "year": 2027,
+   "month": 12,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 9,
+   "year": 2028,
+   "month": 1,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 10,
+   "year": 2028,
+   "month": 2,
+   "debt_at_start": {}
+  },
+  {
+   "month_index": 11,
+   "year": 2028,
+   "month": 3,
+   "debt_at_start": {}
+  }
+ ],
+ "any_annual_binding": true
+}
